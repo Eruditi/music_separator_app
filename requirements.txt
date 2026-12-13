@@ -15,7 +15,8 @@ PyQt5>=5.15.0
 PyQt5-tools>=5.15.0
 
 # 数值计算
-numpy>=1.21.0
+# numpy 上限 2：spleeter 2.4.2 的 requires_dist 明确要求 numpy<2.0.0，装上 2.x 会在运行时崩
+numpy>=1.21.0,<2
 scipy>=1.9.0
 
 # 系统工具
