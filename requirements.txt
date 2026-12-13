@@ -1,26 +1,26 @@
 # 音频处理和AI模型
-torch>=2.0.0
-torchaudio>=2.0.0
-demucs>=4.0.0
+torch>=2.15.0
+torchaudio>=2.11.1
+demucs>=4.1.0
 spleeter>=2.3.0
-tensorflow>=2.10.0
+tensorflow>=2.22.0
 
 # 音频处理
-librosa>=0.10.0
-soundfile>=0.12.0
+librosa>=1.0.1
+soundfile>=0.14.0
 ffmpeg-python>=0.2.0
 
 # GUI和界面
-PyQt5>=5.15.0
-PyQt5-tools>=5.15.0
+PyQt5>=5.15.11
+PyQt5-tools>=5.15.11.4.0
 
 # 数值计算
 # numpy 上限 2：spleeter 2.4.2 的 requires_dist 明确要求 numpy<2.0.0，装上 2.x 会在运行时崩
-numpy>=1.21.0,<2
-scipy>=1.9.0
+numpy>=1.26.4,<2
+scipy>=1.18.1
 
 # 系统工具
-psutil>=5.9.0
+psutil>=7.2.2
 
 # 类型注解兼容
-typing-extensions>=4.0.0
+typing-extensions>=4.16.0
