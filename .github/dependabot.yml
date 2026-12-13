@@ -9,7 +9,3 @@ updates:
       python-deps:
         patterns:
           - "*"
-    ignore:
-      # spleeter 2.4.2 declares numpy<2.0.0; numpy 2.x breaks it at runtime
-      - dependency-name: "numpy"
-        update-types: ["version-update:semver-major"]
