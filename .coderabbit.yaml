@@ -1,0 +1,29 @@
+# CodeRabbit 评审配置（V2）
+# 文档：https://docs.coderabbit.ai/reference/configuration
+version: 2
+
+language: "zh-CN"
+tone_instructions: "直说问题和改法，不写客套话；不确定的地方标明「需人工确认」。"
+
+reviews:
+  profile: "chill"
+  high_level_summary: true
+  poem: false
+  review_status: true
+  auto_review:
+    enabled: true
+    drafts: false
+    auto_incremental_review: true
+  path_filters:
+    # 随仓库分发的 ffmpeg 二进制、缓存与截图不参与评审
+    - "!ffmpeg/**"
+    - "!**/__pycache__/**"
+    - "!*.pyc"
+    - "!ims/**"
+  path_instructions:
+    - path: "*.py"
+      instructions: |
+        - GUI 相关：耗时操作不得阻塞主线程，注意信号槽跨线程更新界面、窗口关闭时的资源回收。
+        - 模型与音频：分离模型的加载/卸载、显存与内存释放、大文件临时目录清理。
+        - 子进程调用 ffmpeg：路径含空格要正确加引号、设置超时、读取 stderr 并给出可读错误。
+        - 配置读写：settings_manager.py 的落盘要原子（先写临时文件再替换），损坏配置要有兜底默认值。
