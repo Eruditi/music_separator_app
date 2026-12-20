@@ -26,7 +26,7 @@
 ## 系统要求
 
 - **操作系统**: Windows 10/11 (64位)
-- **Python**: 3.8+ (推荐3.11)
+- **Python**: 3.10+ (CI 3.12)
 - **内存**: 8GB+ RAM (推荐16GB+)
 - **显卡**: GPU支持 (可选，用于加速处理)
 - **存储**: 至少5GB可用空间（用于模型和输出文件）
@@ -59,7 +59,7 @@ pip install -r requirements.txt
 或手动安装核心依赖：
 
 ```bash
-pip install torch torchaudio demucs spleeter tensorflow PyQt5 numpy librosa psutil
+pip install torch torchaudio demucs PyQt5 numpy librosa psutil
 ```
 
 ### 4. 首次运行
@@ -90,7 +90,7 @@ python main.py
 
 4. **设置输出目录**
    - 选择分离后文件的保存位置
-   - 默认保存在原文件同目录下的"separated"子目录
+   - 默认保存在原文件所在目录
 
 5. **开始分离**
    - 点击"开始分离"按钮
@@ -101,10 +101,10 @@ python main.py
 
 ### 高级功能
 
-- **模型选择**: 在设置中选择使用Demucs或Spleeter模型
+- **模型选择**: 仅支持 Demucs 模型（2/4 轨用 htdemucs_ft / htdemucs，6 轨用 htdemucs_6s）
 - **GPU加速**: 在设置中启用GPU加速（需要CUDA支持）
 - **批量处理**: 选择多个文件进行批量分离
-- **格式转换**: 在设置中选择输出音频格式
+- **输出格式**: 固定输出 WAV；格式选项当前不生效
 - **预设方案**: 提供音质优先、速度优先、平衡模式、人声专用等预设
 
 ## 项目结构
@@ -140,7 +140,6 @@ music_separator_app/
 - **PyQt5**: 桌面GUI框架
 - **PyTorch**: 深度学习框架
 - **Demucs**: Facebook的音乐源分离模型
-- **Spleeter**: Deezer的分离模型
 - **FFmpeg**: 音频格式转换和处理
 - **NumPy**: 数值计算
 - **Librosa**: 音频分析库

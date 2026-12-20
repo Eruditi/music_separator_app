@@ -1470,7 +1470,7 @@ class MusicSeparatorMainWindow(QMainWindow):
         # 添加功能介绍
         self.log_text.append("🚀 功能特点:")
         self.log_text.append("   • 支持2/4/5/6轨音频分离")
-        self.log_text.append("   • 集成Demucs和Spleeter模型")
+        self.log_text.append("   • 集成Demucs模型")
         self.log_text.append("   • 实时波形预览和处理动画")
         self.log_text.append("   • 完全本地处理，保护隐私")
         self.log_text.append("")
