@@ -22,7 +22,7 @@ jobs:
           python-version: "3.12"
 
       - name: 语法检查
-        run: python -m compileall -q .github/scripts
+        run: python -m compileall -q .
       - name: YAML 配置校验
         run: |
           python -m pip install --quiet --no-cache-dir pyyaml
