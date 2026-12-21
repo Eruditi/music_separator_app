@@ -9,7 +9,7 @@
 
 ## 改代码的规矩
 
-- 模型与推理逻辑放 `src/` 下，路径、端口、模型缓存位置都从配置读，不要写死在代码里
+- 模型与推理逻辑放根目录模块（main.py、models.py 等），路径、端口、模型缓存位置都从配置读，不要写死在代码里
 - 依赖只加必要的：加依赖前先确认 Demucs 生态里没有现成的
 - 改到用法的，README 同步更新
 
@@ -17,7 +17,7 @@
 
 - PR 描述说清楚改了什么、为什么改
 - 跑一遍测试：`python -m pytest tests -q`
-- 顺手确认 `python -m compileall -q src scripts tests` 没有语法错
+- 顺手确认 `python -m compileall -q .` 没有语法错
 - 中文或英文均可
 
 ## PR 上的自动评审
