@@ -121,10 +121,11 @@ music_separator_app/
 ├── .gitignore          # Git忽略文件配置
 ├── ffmpeg/             # FFmpeg二进制文件
 │   └── bin/
-├── pretrained_models/   # AI模型存储目录
-├── logs/               # 应用程序日志目录
-└── __pycache__/        # Python缓存文件
+├── ims/                # README 与文档用图
+└── tests/              # 测试用例
 ```
+
+> 运行期生成（已 gitignore，不入库）：`pretrained_models/`（模型权重首次使用时自动下载）、`logs/`（应用日志）、`__pycache__/`（Python 缓存）。
 
 ## 支持的分离模式
 
